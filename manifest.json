@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "duncan.voxtype",
+  "name": "Voxtype",
+  "version": "1.0.0",
+  "author": "duncan",
+  "license": "MIT",
+  "description": "Longform Voxtype dictation with a live mic waveform and transcript panel.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "activation": "on-demand",
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Voxtype",
+    "description": "Longform dictation with a live mic volume wave and transcript side panel.",
+    "category": "AI",
+    "aliases": [
+      "voxtype",
+      "dictation",
+      "voice"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
